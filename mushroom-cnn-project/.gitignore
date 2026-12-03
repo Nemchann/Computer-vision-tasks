@@ -1,0 +1,6 @@
+data/
+checkpoints/
+*.jpg
+*.png
+__pycache__/
+.venv/
